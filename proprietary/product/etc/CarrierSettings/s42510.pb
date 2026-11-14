@@ -1,5 +1,5 @@
 
-s42510ğ±ˆ¬PN
+s42510äòí°PN
 	3G Portaluwap.orange.co.ilZ"http://192.168.220.15/servlets/mmsj8080"Å
 carrier_name_override_bool(
 carrier_name_stringPartner

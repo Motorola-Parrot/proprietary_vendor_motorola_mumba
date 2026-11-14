@@ -1,5 +1,5 @@
 
-s706040р±Иђ±I
+s706040дтн∞±I
 Movistar INTERNETinternet.movistar.svB
 movistarsvJ
 movistarsvPd
