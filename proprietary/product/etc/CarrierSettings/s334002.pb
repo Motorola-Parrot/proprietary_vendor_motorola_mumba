@@ -1,5 +1,5 @@
 
-s334002העם°"ׂ
+s334002‡מ°"ׂ
 maxImageHeight˜
 maxImageWidth 
 maxMessageSize€€@

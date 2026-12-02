@@ -189,6 +189,9 @@ $
 5
 s20610spn_3d_be_2d_transatel
 20610BE-TRANSATEL
+-
+s20610spn_3d_orange_20_b
+20610orange b
 
 s20610
 20610
@@ -255,9 +258,28 @@ $
 &
 s20801spn_3d_virgin
 20801VIRGIN
+-
+s20801spn_3d_mobile_20_o
+20801mobile o
+7
+s20801spn_3d_netcom_20_mobile
+20801netcom mobile
+*
+s20801spn_3d_networth
+20801networth
+(
+s20801spn_3d_nordnet
+20801nordnet
 (
 s20801spn_3d_rakuten
 20801rakuten
+$
+s20801spn_3d_sewan
+20801sewan
+1
+s20801spn_3d_youprice_20_o
+20801
+youprice o
 
 s20801
 20801
@@ -486,6 +508,9 @@ $
 3
 s21403spn_3d_cable_20_movil
 21403CABLE MOVIL
+,
+s21403spn_3d_euskaltel
+21403	EUSKALTEL
 (
 s21403spn_3d_ibercom
 21403IBERCOM
@@ -501,9 +526,6 @@ $
 5
 s21403spn_3d_virgin_20_telco
 21403VIRGIN TELCO
-,
-s21403spn_3d_euskaltel
-21403	euskaltel
 (
 s21403spn_3d_eusktel
 21403eusktel
@@ -655,9 +677,6 @@ $
 
 s21407
 21407
-,
-s21408spn_3d_euskaltel
-21408	euskaltel
 +
 s21408spn_3d_mobil_20_r
 21408mobil r
@@ -1042,7 +1061,7 @@ telekom.ro
 22606
 &
 s22610spn_3d_orange
-22610ORANGE
+22610orange
 
 s22610
 22610
@@ -1140,6 +1159,9 @@ $
 &
 s23101spn_3d_orange
 23101orange
+
+s23101
+23101
 +
 s23102spn_3d_juro_2e_sk
 23102juro.sk
@@ -2006,12 +2028,12 @@ $
 
 s26002
 26002
- 
-s26003spn_3d_nju
-26003NJU
 &
 s26003spn_3d_orange
 26003ORANGE
+ 
+s26003spn_3d_nju
+26003nju
 
 s26003
 26003
@@ -10065,4 +10087,4 @@ K
 999480
 
 s99999
-99999äòí°
+99999Œ‡î°

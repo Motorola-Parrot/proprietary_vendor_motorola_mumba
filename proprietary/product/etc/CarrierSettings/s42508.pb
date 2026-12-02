@@ -1,5 +1,5 @@
 
-s42508äòí°9
+s42508Œ‡î°9
 GolanTelecom Internetinternet.golantelecom.net.il`
 GolanTelecom MMSmms.golantelecom.net.ilZhttp://mmsc.golantelecom.co.ilb10.224.228.81j80"ù
 carrier_name_override_bool($

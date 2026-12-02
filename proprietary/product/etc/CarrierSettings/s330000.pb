@@ -1,5 +1,5 @@
 
-s330000дтн°"с"
+s330000Њ‡о°"с"
 cdma_3waycall_flash_delay_intИ
 
 httpParamsX-MDN: ##LINE1##

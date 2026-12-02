@@ -1,5 +1,5 @@
 
-s42577äòí°"
+s42577Œ‡î°"
 carrier_name_override_bool(!
 carrier_name_string
 HOT mobile

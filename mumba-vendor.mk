@@ -73,6 +73,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20610.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20610.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20610gid1_3d_bb00.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20610gid1_3d_bb00.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20610spn_3d_be_2d_transatel.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20610spn_3d_be_2d_transatel.pb \
+    vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20610spn_3d_orange_20_b.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20610spn_3d_orange_20_b.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20612.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20612.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20614.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20614.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20614gid1_3d_0e.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20614gid1_3d_0e.pb \
@@ -94,8 +95,14 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20801imsi_3d_20801164.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20801imsi_3d_20801164.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20801spn_3d_1_26_1.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20801spn_3d_1_26_1.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20801spn_3d_mobile.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20801spn_3d_mobile.pb \
+    vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20801spn_3d_mobile_20_o.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20801spn_3d_mobile_20_o.pb \
+    vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20801spn_3d_netcom_20_mobile.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20801spn_3d_netcom_20_mobile.pb \
+    vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20801spn_3d_networth.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20801spn_3d_networth.pb \
+    vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20801spn_3d_nordnet.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20801spn_3d_nordnet.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20801spn_3d_rakuten.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20801spn_3d_rakuten.pb \
+    vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20801spn_3d_sewan.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20801spn_3d_sewan.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20801spn_3d_virgin.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20801spn_3d_virgin.pb \
+    vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20801spn_3d_youprice_20_o.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20801spn_3d_youprice_20_o.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20802.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20802.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s20809.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s20809.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s208090.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s208090.pb \
@@ -227,7 +234,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s21407imsi_3d_2140759577xxxxx.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s21407imsi_3d_2140759577xxxxx.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s21407imsi_3d_2140796692xxxxx.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s21407imsi_3d_2140796692xxxxx.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s21408.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s21408.pb \
-    vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s21408spn_3d_euskaltel.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s21408spn_3d_euskaltel.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s21408spn_3d_mobil_20_r.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s21408spn_3d_mobil_20_r.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s21408spn_3d_mobilr.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s21408spn_3d_mobilr.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s21409.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s21409.pb \
@@ -383,6 +389,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s23003spn_3d_vodafone_20_cz.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s23003spn_3d_vodafone_20_cz.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s23099.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s23099.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s23099imsi_3d_x.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s23099imsi_3d_x.pb \
+    vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s23101.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s23101.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s23101spn_3d_orange.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s23101spn_3d_orange.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s23102.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s23102.pb \
     vendor/motorola/mumba/proprietary/product/etc/CarrierSettings/s23102spn_3d_juro_2e_sk.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s23102spn_3d_juro_2e_sk.pb \

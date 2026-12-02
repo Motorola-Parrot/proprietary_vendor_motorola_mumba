@@ -20,6 +20,7 @@ AB_OTA_PARTITIONS += \
     shrm \
     storsec \
     tz \
+    uefi \
     uefisecapp \
     xbl \
     xbl_config \
