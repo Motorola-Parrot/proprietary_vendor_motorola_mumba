@@ -1,5 +1,5 @@
 
-s72416äòí°š1
+s72416Œ‡î°š1
 OI:INTERNET:3gprs.oi.com.brBoiJoiPpxe
 OI:MMS:3mmsgprs.oi.com.brBoimmsJoioioiPZhttp://200.222.42.204:8002b192.168.10.50j3128px"®›
 .call_redirection_service_component_name_stringicom.motorola.callredirectionservice/com.motorola.callredirectionservice.common.MoliCallRedirectionService&
