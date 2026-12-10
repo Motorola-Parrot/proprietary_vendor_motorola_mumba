@@ -13,35 +13,6 @@ soong_namespace {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.secure_element.thales.libse",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/android.hardware.secure_element.thales.libse.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "libhardware",
-                "liblog",
-                "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "camera.device@1.0-impl",
     owner: "motorola",
     strip: {
@@ -7348,41 +7319,6 @@ cc_prebuilt_binary {
                 "libhardware",
                 "android.hardware.biometrics.fingerprint-V4-ndk",
                 "android.hardware.biometrics.common-V4-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "android.hardware.secure_element-service.thales",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.secure_element-service.thales",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "android.hardware.secure_element-V1-ndk",
-                "android.hardware.secure_element.thales.libse",
-                "libstnfc-streset",
-                "libbase",
-                "libcutils",
-                "libhardware",
-                "liblog",
-                "libutils",
-                "libnativecosupdateapi-thales",
                 "libc++",
                 "libc",
                 "libm",
